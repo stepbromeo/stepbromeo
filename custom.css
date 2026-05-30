@@ -1,0 +1,48 @@
+.hero-section {
+background-image: url('lrt.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+color: #ffffff;
+padding: 80px 0;
+overflow: hidden;
+}
+.hero-overlay {
+padding: 80px 0;
+width: 100%;
+}
+.hero-img {
+width: 350px;
+height: 400px;
+object-fit: contain;
+object-position: center;
+}
+.feature-card {
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feature-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.carousel-slide {
+min-height: 220px;
+}
+.slide-1 {
+background: #430000;
+}
+.slide-2 {
+background: #221575;
+}
+.slide-3 {
+background: #2a773d;
+}
+.testimonial-card {
+background: #f8f9fa;
+}
+footer {
+background: #212529;
+color: #adb5bd;
+}
+.btn-primary {
+border-radius: 8px;
+}
